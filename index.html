@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yash P Chavan — Full Stack Developer &amp; Interface Designer</title>
+<meta name="description" content="Portfolio of Yash P Chavan — full stack developer and interface designer building deterministic backends, real-time systems and interactive 3D web experiences. BCA '27, KLE Technological University." />
+<meta name="theme-color" content="#f2efe6" />
+<meta property="og:title" content="Yash P Chavan — Full Stack Developer &amp; Interface Designer" />
+<meta property="og:description" content="Deterministic backends. Real-time systems. Interactive 3D interfaces." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300..800;1,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f2efe6'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23151713' stroke-width='3'/%3E%3Cellipse cx='32' cy='32' rx='26' ry='10' fill='none' stroke='%23f05223' stroke-width='2' transform='rotate(-28 32 32)'/%3E%3C/svg%3E" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+<div class="scroll-progress" aria-hidden="true"><span id="scroll-bar"></span></div>
+
+<header class="hud" id="hud">
+  <a class="brand" href="#top" aria-label="Yash P Chavan, home">
+    <span class="brand-mark">&lt;YC<span class="brand-slash">/</span>&gt;</span>
+    <span class="brand-state"><i class="live-dot"></i>online</span>
+  </a>
+  <nav class="nav-links" id="nav-menu" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#deck">Terminal</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-ghost nav-cta" href="assets/Yash_Chavan_Resume.pdf" download>
+    Resume <span aria-hidden="true">↗</span>
+  </a>
+  <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="hero-copy">
+      <p class="eyebrow reveal">
+        <span class="live-dot"></span> Open to internships &amp; collaborations
+      </p>
+      <h1 class="hero-title reveal">
+        Yash P<br /><span class="grad">Chavan</span>
+      </h1>
+      <p class="hero-role reveal">
+        <span class="mono">Full Stack Developer</span>
+        <span class="slash" aria-hidden="true">/</span>
+        <span id="role-rotator" class="rotator">Interface Designer</span><span class="caret" aria-hidden="true"></span>
+      </p>
+      <p class="hero-lede reveal">
+        I build high-performance web applications, deterministic backend engines and real-time
+        systems — then wrap them in interfaces that feel alive. Currently studying
+        <strong>BCA at KLE Technological University</strong>, Hubballi.
+      </p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary magnetic" href="#projects">
+          Explore the work <span aria-hidden="true">→</span>
+        </a>
+        <a class="btn btn-outline magnetic" href="assets/Yash_Chavan_Resume.pdf" target="_blank" rel="noopener">
+          View résumé <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="hero-meta reveal">
+        <span class="meta-item"><i class="pin"></i>Hubballi-Dharwad, IN</span>
+        <span class="meta-item mono" id="local-clock">--:--:-- IST</span>
+        <span class="meta-item"><span class="dot-sep"></span>Batch of 2027</span>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" id="hero-visual">
+      <div class="visual-frame">
+        <div class="frame-corner tl"></div>
+        <div class="frame-corner tr"></div>
+        <div class="frame-corner bl"></div>
+        <div class="frame-corner br"></div>
+        <canvas id="hero-canvas" aria-label="Interactive 3D satellite model. Drag to orbit."></canvas>
+        <div class="hud-label hud-top">
+          <span class="mono">FIG. 01 — KINETIC STUDY</span>
+          <span class="mono dim">STATUS <b class="ok">OPEN</b></span>
+        </div>
+        <div class="hud-label hud-bottom">
+          <span class="mono dim">ROT <b id="tel-rot">000.0°</b></span>
+          <span class="mono dim">FPS <b id="tel-fps">60</b></span>
+          <span class="mono dim">THRUST <b id="tel-thrust">IDLE</b></span>
+        </div>
+        <div class="boost-tag" id="boost-tag" aria-live="polite"></div>
+      </div>
+      <p class="hero-hint mono">drag to orbit · click the craft to boost</p>
+    </div>
+
+    <a class="scroll-cue" href="#about" aria-label="Scroll to the about section">
+      <span class="mono">scroll</span><span class="cue-line"></span>
+    </a>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>PYTHON</span><i>✦</i><span>REACT</span><i>✦</i><span>FASTAPI</span><i>✦</i>
+      <span>THREE.JS</span><i>✦</i><span>NODE.JS</span><i>✦</i><span>CHROMADB</span><i>✦</i>
+      <span>GEMINI API</span><i>✦</i><span>SOCKET.IO</span><i>✦</i><span>MONGODB</span><i>✦</i>
+      <span>DOCKER</span><i>✦</i><span>TAILWIND</span><i>✦</i><span>MAPBOX GL</span><i>✦</i>
+      <span>PYTHON</span><i>✦</i><span>REACT</span><i>✦</i><span>FASTAPI</span><i>✦</i>
+      <span>THREE.JS</span><i>✦</i><span>NODE.JS</span><i>✦</i><span>CHROMADB</span><i>✦</i>
+      <span>GEMINI API</span><i>✦</i><span>SOCKET.IO</span><i>✦</i><span>MONGODB</span><i>✦</i>
+      <span>DOCKER</span><i>✦</i><span>TAILWIND</span><i>✦</i><span>MAPBOX GL</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="section" id="about">
+    <div class="section-head">
+      <p class="eyebrow reveal">01 — About</p>
+      <h2 class="reveal">Engineer by training.<br /><span class="grad-2">Designer by instinct.</span></h2>
+      <p class="section-sub reveal">
+        I care about the whole stack: the milliseconds inside a database query, the physics
+        behind an orbital calculation, and the easing curve on a button.
+      </p>
+    </div>
+
+    <div class="about-grid">
+      <aside class="profile-card reveal tilt">
+        <div class="portrait-wrap">
+          <div class="ring ring-a" aria-hidden="true"></div>
+          <div class="ring ring-b" aria-hidden="true"></div>
+          <div class="ring ring-c" aria-hidden="true"></div>
+          <div class="satellite-dot" aria-hidden="true"></div>
+          <img src="assets/profile.png" alt="Portrait of Yash P Chavan" width="400" height="400" loading="lazy" />
+        </div>
+        <div class="profile-body">
+          <h3>Yash P Chavan</h3>
+          <p class="mono small">01FE24BCA030 · BCA '27</p>
+          <p class="profile-note">
+            Building at the intersection of clean architecture, applied AI and motion-led interface design.
+          </p>
+          <div class="profile-links">
+            <a href="https://github.com/Yash-Chavan-29" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://linkedin.com/in/yash-chavan-29sep" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </aside>
+
+      <div class="about-body">
+        <p class="about-lead reveal">
+          I'm a full-stack developer and interface designer from Hubballi, India. Most of my work
+          starts with a system that has to be correct — a soil-hydrology twin, a vector retrieval
+          pipeline, a live fleet telemetry mesh — and ends with an interface that makes that
+          complexity feel obvious.
+        </p>
+        <p class="reveal">
+          I work primarily in <strong>Python, React and Node.js</strong>, with a growing focus on
+          applied GenAI and WebGL. I test what I ship: my recent repositories carry 57+ automated
+          tests across PyTest, Jest and Streamlit's AppTest. Right now I'm deepening Three.js and
+          production RAG architecture while finishing my degree.
+        </p>
+
+        <div class="fact-grid">
+          <div class="fact reveal">
+            <span class="fact-label mono">LOCATION</span>
+            <span class="fact-value">Hubballi-Dharwad, Karnataka</span>
+          </div>
+          <div class="fact reveal">
+            <span class="fact-label mono">DEGREE</span>
+            <span class="fact-value">BCA · KLE Technological University</span>
+          </div>
+          <div class="fact reveal">
+            <span class="fact-label mono">GRADUATING</span>
+            <span class="fact-value">July 2027</span>
+          </div>
+          <div class="fact reveal">
+            <span class="fact-label mono">FOCUS</span>
+            <span class="fact-value">Full stack · GenAI · Real-time 3D</span>
+          </div>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-mark" aria-hidden="true">KLE</div>
+          <div>
+            <h4>KLE Technological University</h4>
+            <p class="mono small">B.C.A. — Department of Computer Applications</p>
+            <p class="edu-courses">
+              Data Structures &amp; Algorithms · OOP · DBMS · Operating Systems · Web Technologies
+            </p>
+          </div>
+        </div>
+
+        <div class="log-block reveal">
+          <h4 class="log-title mono">TIMELINE <span class="dim">// expand an entry</span></h4>
+          <div class="log-list">
+            <details class="log-entry">
+              <summary>
+                <span class="log-year mono">2026</span>
+                <span class="log-head">SuryaJal &amp; Persona Chat AI — applied GenAI</span>
+                <span class="log-toggle" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Shipped a FAO-56 solar-aware agronomic digital twin with five optimisation engines
+                and trilingual voice output, plus a FastAPI + ChromaDB persona RAG backend with
+                Hinglish normalisation and PII redaction. 43 tests between them.
+              </p>
+            </details>
+            <details class="log-entry">
+              <summary>
+                <span class="log-year mono">2026</span>
+                <span class="log-head">StarForge &amp; Hack Valley — systems under deadline</span>
+                <span class="log-toggle" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Authored the AegisCosmos orbital-conjunction architecture and visualiser, and
+                contributed scouting and submission material for Hack Valley team rounds. Learned
+                to scope ruthlessly and document for evaluators.
+              </p>
+            </details>
+            <details class="log-entry">
+              <summary>
+                <span class="log-year mono">2025</span>
+                <span class="log-head">Real-time systems &amp; full-stack products</span>
+                <span class="log-toggle" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Built Convoy Coordinator (Socket.io fleet telemetry, Mapbox GL, shared expense
+                ledger), FITSync (deterministic nutrition engine behind Zod-validated APIs) and
+                EventHub (role-based campus events with QR passes).
+              </p>
+            </details>
+            <details class="log-entry">
+              <summary>
+                <span class="log-year mono">2024</span>
+                <span class="log-head">Started BCA at KLE Technological University</span>
+                <span class="log-toggle" aria-hidden="true">+</span>
+              </summary>
+              <p>
+                Began a computer applications degree with a deliberate focus on shipping real
+                systems rather than tutorial projects — every semester since has ended with
+                deployed or published work.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat reveal">
+        <span class="stat-num"><span data-count="6">0</span></span>
+        <span class="stat-label mono">FEATURED BUILDS</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num"><span data-count="57">0</span><em>+</em></span>
+        <span class="stat-label mono">AUTOMATED TESTS</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num"><span data-count="5">0</span></span>
+        <span class="stat-label mono">AI ENGINES IN SURYAJAL</span>
+      </div>
+      <div class="stat reveal">
+        <span class="stat-num"><span data-count="3">0</span></span>
+        <span class="stat-label mono">HACKATHON ROUNDS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="section" id="skills">
+    <div class="section-head">
+      <p class="eyebrow reveal">02 — Toolkit</p>
+      <h2 class="reveal">A stack tuned for<br /><span class="grad">shipping, not slides.</span></h2>
+      <p class="section-sub reveal">
+        Hover the map to inspect a tool. Select a group to filter it, or click a node to open
+        its readout.
+      </p>
+    </div>
+
+    <div class="skills-console reveal">
+      <div class="skill-map-wrap">
+        <div class="map-toolbar">
+          <button class="chip is-active" data-skill-cat="all" type="button">All systems</button>
+          <button class="chip" data-skill-cat="frontend" type="button"><i class="swatch sw-cyan"></i>Frontend</button>
+          <button class="chip" data-skill-cat="backend" type="button"><i class="swatch sw-emerald"></i>Backend</button>
+          <button class="chip" data-skill-cat="data" type="button"><i class="swatch sw-indigo"></i>Data / AI</button>
+          <button class="chip" data-skill-cat="tools" type="button"><i class="swatch sw-amber"></i>DevOps</button>
+        </div>
+        <div class="canvas-holder">
+          <canvas id="skill-canvas" role="img" aria-label="Interactive map of technical skills. Use the category buttons or the accessible skill list below."></canvas>
+        </div>
+        <p class="map-hint mono">16 NODES · 4 GROUPS · LIVE HIT-TESTING</p>
+        <ul class="visually-hidden" id="skill-accessible-list" aria-label="Skill list"></ul>
+      </div>
+
+      <aside class="skill-readout" aria-live="polite">
+        <p class="mono readout-kicker">TOOL READOUT</p>
+        <div id="skill-detail">
+          <h3 class="readout-title">Select a node</h3>
+          <p class="readout-body">
+            The orbit map is a live 2D model — each node is a technology I use, sized by how deep
+            I've gone with it. Point at a node to inspect it.
+          </p>
+          <div class="readout-stats">
+            <div><span class="mono dim">GROUP</span><strong>—</strong></div>
+            <div><span class="mono dim">DEPTH</span><strong>—</strong></div>
+          </div>
+        </div>
+        <div class="readout-footer mono">
+          <span><i class="live-dot"></i> 16 tools mapped</span>
+          <span class="dim">SELF-ASSESSED</span>
+        </div>
+      </aside>
+    </div>
+
+    <div class="cap-grid">
+      <article class="cap-card reveal tilt">
+        <header><span class="cap-index mono">A/01</span><h3>Frontend craft</h3></header>
+        <p>Motion-led, accessible interfaces with real state, not static mockups.</p>
+        <ul class="bar-list">
+          <li><span>React.js</span><i><b style="--v:92%"></b></i><em class="mono">92</em></li>
+          <li><span>JavaScript ES6+</span><i><b style="--v:90%"></b></i><em class="mono">90</em></li>
+          <li><span>Tailwind CSS</span><i><b style="--v:88%"></b></i><em class="mono">88</em></li>
+          <li><span>HTML5 / CSS3</span><i><b style="--v:94%"></b></i><em class="mono">94</em></li>
+        </ul>
+      </article>
+      <article class="cap-card reveal tilt">
+        <header><span class="cap-index mono">A/02</span><h3>Backend &amp; APIs</h3></header>
+        <p>Contracts first: validated inputs, authorised routes, tested responses.</p>
+        <ul class="bar-list">
+          <li><span>Python</span><i><b style="--v:91%"></b></i><em class="mono">91</em></li>
+          <li><span>FastAPI</span><i><b style="--v:91%"></b></i><em class="mono">91</em></li>
+          <li><span>Node / Express</span><i><b style="--v:90%"></b></i><em class="mono">90</em></li>
+          <li><span>Socket.io</span><i><b style="--v:85%"></b></i><em class="mono">85</em></li>
+        </ul>
+      </article>
+      <article class="cap-card reveal tilt">
+        <header><span class="cap-index mono">A/03</span><h3>Data &amp; applied AI</h3></header>
+        <p>Vector retrieval, deterministic maths, and models kept on a short leash.</p>
+        <ul class="bar-list">
+          <li><span>MongoDB</span><i><b style="--v:88%"></b></i><em class="mono">88</em></li>
+          <li><span>PostgreSQL / SQL</span><i><b style="--v:82%"></b></i><em class="mono">82</em></li>
+          <li><span>ChromaDB</span><i><b style="--v:86%"></b></i><em class="mono">86</em></li>
+          <li><span>Gemini API</span><i><b style="--v:90%"></b></i><em class="mono">90</em></li>
+        </ul>
+      </article>
+      <article class="cap-card reveal tilt">
+        <header><span class="cap-index mono">A/04</span><h3>DevOps &amp; tools</h3></header>
+        <p>Reproducible environments, sharp diffs, and tests that actually run.</p>
+        <ul class="bar-list">
+          <li><span>Git / GitHub</span><i><b style="--v:92%"></b></i><em class="mono">92</em></li>
+          <li><span>Docker</span><i><b style="--v:80%"></b></i><em class="mono">80</em></li>
+          <li><span>Jest / PyTest</span><i><b style="--v:86%"></b></i><em class="mono">86</em></li>
+          <li><span>Mapbox GL</span><i><b style="--v:78%"></b></i><em class="mono">78</em></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="section" id="projects">
+    <div class="section-head">
+      <p class="eyebrow reveal">03 — Selected work</p>
+      <h2 class="reveal">Systems I've built,<br /><span class="grad-2">end to end.</span></h2>
+      <p class="section-sub reveal">
+        Select a project to load a live WebGL study. Each one shipped with tests, documentation
+        and a working deployment path.
+      </p>
+    </div>
+
+    <div class="pod-viewer reveal" id="pod-viewer">
+      <div class="pod-stage">
+        <canvas id="pod-canvas" aria-label="Wireframe 3D representation of the selected project"></canvas>
+        <div class="pod-hud mono">
+          <span id="pod-code">FIG. 01</span>
+          <span class="dim">WEBGL STUDY</span>
+        </div>
+        <p class="pod-hint mono">drag to rotate</p>
+      </div>
+      <div class="pod-info">
+        <p class="pod-cat mono" id="pod-category">AI / PYTHON</p>
+        <h3 id="pod-title">SuryaJal</h3>
+        <p class="pod-pitch" id="pod-pitch">
+          A solar-aware agronomic digital twin that synchronises soil hydrology with the sun that
+          pumps the water.
+        </p>
+        <div class="pod-metrics" id="pod-metrics"></div>
+        <ul class="tag-list" id="pod-stack"></ul>
+        <div class="pod-actions">
+          <button class="btn btn-primary" id="pod-open" type="button">Read full brief <span aria-hidden="true">→</span></button>
+          <a class="btn btn-outline" id="pod-link" href="https://github.com/Yash-Chavan-29" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="filter-row" role="group" aria-label="Filter projects">
+      <button class="chip is-active" data-filter="all" type="button">All work</button>
+      <button class="chip" data-filter="ai" type="button">AI / Python</button>
+      <button class="chip" data-filter="fullstack" type="button">Full stack</button>
+      <button class="chip" data-filter="realtime" type="button">Real-time</button>
+      <button class="chip" data-filter="webgl" type="button">WebGL</button>
+      <span class="filter-count mono" id="filter-count">6 PROJECTS</span>
+    </div>
+
+    <div class="project-grid" id="project-grid"></div>
+
+    <div class="archive reveal">
+      <h4 class="mono">ARCHIVE <span class="dim">// also on GitHub</span></h4>
+      <ul>
+        <li>
+          <a href="https://github.com/Yash-Chavan-29/AI-Presentation-Generator" target="_blank" rel="noopener">
+            <span>AI Presentation Generator</span>
+            <em>React · Gemini · PptxGenJS · Puppeteer</em>
+            <b aria-hidden="true">↗</b>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Yash-Chavan-29/Vortex-Stores-EcoStream" target="_blank" rel="noopener">
+            <span>Vortex Stores &amp; EcoStream</span>
+            <em>MERN · Docker · Capacitor</em>
+            <b aria-hidden="true">↗</b>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/Yash-Chavan-29/3D-Space-Portfolio" target="_blank" rel="noopener">
+            <span>3D Space Portfolio</span>
+            <em>Three.js · WebGL · Yash Shell</em>
+            <b aria-hidden="true">↗</b>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= DECK ================= -->
+  <section class="section" id="deck">
+    <div class="section-head">
+      <p class="eyebrow reveal">04 — Terminal</p>
+      <h2 class="reveal">Ask the portfolio<br /><span class="grad">a question.</span></h2>
+      <p class="section-sub reveal">
+        A small shell that reads from the same project data as the rest of this page. Try
+        <code>help</code>, <code>projects</code>, or <code>whoami</code>.
+      </p>
+    </div>
+
+    <div class="deck-grid">
+      <div class="terminal reveal" id="terminal">
+        <div class="term-bar">
+          <span class="term-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mono">yash@portfolio — zsh</span>
+          <span class="mono dim">80×24</span>
+        </div>
+        <div class="term-body" id="term-body" role="log" aria-live="polite" aria-label="Terminal output"></div>
+        <form class="term-input-row" id="term-form" autocomplete="off">
+          <label class="mono prompt" for="term-input">yash@portfolio:~$</label>
+          <input id="term-input" class="term-input" type="text" spellcheck="false" autocomplete="off" aria-label="Terminal command input" placeholder="type a command" />
+        </form>
+        <div class="term-chips" id="term-chips">
+          <button type="button" data-cmd="whoami">whoami</button>
+          <button type="button" data-cmd="projects">projects</button>
+          <button type="button" data-cmd="skills">skills</button>
+          <button type="button" data-cmd="contact">contact</button>
+          <button type="button" data-cmd="clear">clear</button>
+        </div>
+      </div>
+
+      <aside class="resume-card reveal">
+        <p class="mono resume-kicker">VERIFIED DOCUMENT · UPDATED NOV 2026</p>
+        <h3>One page.<br />Everything that matters.</h3>
+        <p>
+          Education, the four headline engineering projects, the full stack and the numbers
+          behind them — formatted for a 30-second recruiter scan.
+        </p>
+        <ul class="resume-points">
+          <li><span class="mono">01</span> 57+ passing tests across three projects</li>
+          <li><span class="mono">02</span> FAO-56 digital twin · 5 optimisation engines</li>
+          <li><span class="mono">03</span> Real-time WebSocket fleet telemetry</li>
+          <li><span class="mono">04</span> Vector RAG with PII redaction</li>
+        </ul>
+        <div class="resume-actions">
+          <a class="btn btn-primary" href="assets/Yash_Chavan_Resume.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+          <a class="btn btn-outline" href="assets/Yash_Chavan_Resume.pdf" target="_blank" rel="noopener">Open in tab <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="mono tiny dim">PDF · 1 PAGE · A4</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="section contact" id="contact">
+    <div class="section-head">
+      <p class="eyebrow reveal">05 — Contact</p>
+      <h2 class="reveal">Let's build something<br /><span class="grad">worth keeping.</span></h2>
+      <p class="section-sub reveal">
+        Internships, freelance interfaces, or a GenAI system that needs a backend you can trust —
+        my inbox is open.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-left reveal">
+        <p class="mono contact-label">EMAIL</p>
+        <button class="email-copy" id="email-copy" type="button" data-email="chavanyash1429@gmail.com" aria-label="Copy email address chavanyash1429@gmail.com">
+          <span>chavanyash1429@gmail.com</span>
+          <i aria-hidden="true">copy</i>
+        </button>
+
+        <div class="social-stack">
+          <a class="social-card tilt" href="https://github.com/Yash-Chavan-29" target="_blank" rel="noopener">
+            <span class="social-icon" aria-hidden="true">GH</span>
+            <span><strong>GitHub</strong><em class="mono">Yash-Chavan-29</em></span>
+            <b aria-hidden="true">↗</b>
+          </a>
+          <a class="social-card tilt" href="https://linkedin.com/in/yash-chavan-29sep" target="_blank" rel="noopener">
+            <span class="social-icon" aria-hidden="true">in</span>
+            <span><strong>LinkedIn</strong><em class="mono">yash-chavan-29sep</em></span>
+            <b aria-hidden="true">↗</b>
+          </a>
+        </div>
+
+        <div class="availability">
+          <i class="live-dot"></i>
+          <p><strong>Available for Summer 2026 / 2027 internships.</strong> Based in Hubballi — open to remote and relocation.</p>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contact-form" novalidate>
+        <div class="field">
+          <label for="cf-name">Your name</label>
+          <input id="cf-name" name="name" type="text" placeholder="Ada Lovelace" required minlength="2" />
+          <span class="field-error" data-error-for="cf-name"></span>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" placeholder="you@company.com" required />
+          <span class="field-error" data-error-for="cf-email"></span>
+        </div>
+        <div class="field">
+          <label for="cf-message">What are you building?</label>
+          <textarea id="cf-message" name="message" rows="4" placeholder="A quick line about the role, project or idea…" required minlength="10"></textarea>
+          <span class="field-error" data-error-for="cf-message"></span>
+        </div>
+        <button class="btn btn-primary btn-block" type="submit" id="cf-submit">
+          Send message <span aria-hidden="true">→</span>
+        </button>
+        <p class="form-note mono">
+          Opens a pre-filled email in your mail client. No data is stored or sent to a server.
+        </p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">&lt;YC<span class="brand-slash">/</span>&gt;</span>
+      <p>Designed &amp; engineered by Yash P Chavan.<br /><span class="dim">Built with vanilla JS and Three.js — no framework, no build step.</span></p>
+    </div>
+    <div class="footer-meta mono">
+      <span><i class="live-dot"></i> Open for work</span>
+      <span id="footer-clock">--:-- IST</span>
+      <span>© <span id="year">2026</span> Yash P Chavan</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/Yash-Chavan-29" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/yash-chavan-29sep" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:chavanyash1429@gmail.com">Email</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-panel" role="document">
+    <button class="modal-close" id="modal-close" type="button" aria-label="Close project brief">✕</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<p class="visually-hidden" id="live-announcer" aria-live="polite"></p>
+
+<noscript>
+  <div class="noscript">This portfolio uses JavaScript for its 3D models and interactions. The résumé and contact links are still available above.</div>
+</noscript>
+
+<script src="assets/vendor/three.min.js"></script>
+<script src="models.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
