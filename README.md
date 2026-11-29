@@ -29,6 +29,25 @@
 
 ---
 
+## 🚀 Featured Engineering Projects *(Prioritized)*
+
+| Priority | Project | Domain | Architecture & Key Impact | Core Stack |
+| :---: | :--- | :--- | :--- | :--- |
+| **#1** | [**GeoGen AI**](https://github.com/Yash-Chavan-29/geogen-ai) &bull; [*(Live App)*](https://yash-chavan-29.github.io/geogen-ai/) | GeoAI & Spatial Intelligence | Real-time spatial trip intelligence converting natural-language travel briefs into live Mapbox GL road geometry across India, Gemini concierge, and NLP aspect-based review sentiment classification. | `React 19` `FastAPI` `Mapbox GL` `Gemini AI` `NLP` |
+| **#2** | [**Sentinel-AI**](https://github.com/Yash-Chavan-29/Sentinal-AI) &bull; [*(Architecture)*](https://github.com/Yash-Chavan-29/Sentinal-AI#live-tracking--altercation-previews) | Computer Vision & Security | Autonomous live CCTV surveillance & altercation intelligence pairing Ultralytics YOLO11n ByteTrack multi-subject tracking with an X3D-M 3D CNN and kinetic energy analysis for sub-second physical threat detection. | `PyTorch` `YOLO11n` `3D CNN` `FastAPI` `ByteTrack` |
+| **#3** | [**SuryaJal™ (ಸೂರ್ಯಜಲ)**](https://github.com/Yash-Chavan-29/SuryaJal) | AgriTech & CleanTech | Solar-aware FAO-56 soil hydrology digital twin with 5 real-time optimization engines, Gemini 2.5 Vision Scout & trilingual Indic voice copilot (`gTTS`). `10/10` PyTests passing. | `Python` `Streamlit` `Gemini Vision` `Plotly 3D` |
+| **#4** | [**Persona Chat AI**](https://github.com/Yash-Chavan-29/persona-chat-ai) | GenAI / Vector RAG | FastAPI microservice parsing WhatsApp/Telegram logs into ChromaDB embeddings with PII redaction, Hinglish harmonization & realistic typing bursts (`33/33` PyTests passing). | `FastAPI` `ChromaDB` `Gemini 2.5` `Docker` |
+| **#5** | [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) &bull; [*(Walkthrough)*](https://github.com/Yash-Chavan-29/FITSync#video-overview--interactive-walkthrough) | HealthTech & Generative AI | Deterministic Mifflin-St Jeor nutrition engine paired with adaptive Gemini 2.5 Flash meal swaps, automated 5-page clinical PDF protocol generation, real-time metabolic window tracking, and Foundry Reelmark UI. | `React` `Express` `MongoDB` `Gemini 2.5` `jsPDF` |
+| **#6** | [**SupeRR Selector S2**](https://github.com/Yash-Chavan-29/superr-selector-s2-dashboard) | Sports Analytics & Decision AI | Rajasthan Royals IPL 2027 pressure scouting dashboard modeling phase-wise ball-by-ball performance, boundary friction, and match-up situational matrix for squad selection. | `Python` `Streamlit` `Pandas` `Plotly 3D` `Analytics` |
+| **#7** | [**Convoy Coordinator**](https://github.com/Yash-Chavan-29/Convoy-Coordinator) | Real-Time Systems | Multi-vehicle GPS telemetry sync via WebSockets (`socket.io`), Mapbox GL live tracking, route coordination & shared expense ledger with Capacitor Android support. | `React` `Socket.io` `Mapbox GL` `Capacitor` |
+| **#8** | [**Interactive Portfolio**](https://github.com/Yash-Chavan-29/interactive-portfolio) &bull; [*(Live WebGL)*](https://yash-chavan-29.github.io/interactive-portfolio/) | Creative WebGL & UI Craft | Editorial paper-and-ink interactive portfolio featuring kinetic Three.js blueprint craft, 2D orbit skill map, and Yash Shell interactive CLI. | `Three.js` `WebGL` `Tailwind CSS` `JavaScript` |
+| **#9** | [**EventHub**](https://github.com/Yash-Chavan-29/EventHub) | Full-Stack Web | Campus event ecosystem for discovery, registrations, RBAC organizer controls & admin auditing dashboard built on MERN. | `React` `Node.js` `Express` `MongoDB` |
+| **#10** | [**AI Presentation Generator**](https://github.com/Yash-Chavan-29/AI-Presentation-Generator) | GenAI Automation | Natural-language brief & source code to structured PowerPoint (`.pptx`) & PDF deck pipeline powered by Google Gemini AI & PptxGenJS / Puppeteer. | `Gemini AI` `Node.js` `PptxGenJS` `Puppeteer` |
+| **#11** | [**Vortex Stores & EcoStream**](https://github.com/Yash-Chavan-29/Vortex-Stores-EcoStream) | Full-Stack MERN & Mobile | Responsive gadget e-commerce platform (`Docker Compose`) and cross-platform Android audio streamer (`Capacitor`). | `MERN` `Docker` `Capacitor` `Tailwind` |
+| **#12** | [**AegisCosmos**](https://github.com/Yash-Chavan-29/AegisCosmos) | Aerospace Architecture | *(Architecture & Spec Package)* Orbital conjunction shield blueprint, interactive system visualizer & evaluator utilities. | `Architecture` `HTML5` `Python` `Specs` |
+
+---
+
 ## 📸 Flagship Systems Tour
 
 <table align="center" width="100%">
@@ -69,25 +88,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## 🚀 Featured Engineering Projects *(Prioritized)*
-
-| Priority | Project | Domain | Architecture & Key Impact | Core Stack |
-| :---: | :--- | :--- | :--- | :--- |
-| **#1** | [**GeoGen AI**](https://github.com/Yash-Chavan-29/geogen-ai) &bull; [*(Live App)*](https://yash-chavan-29.github.io/geogen-ai/) | GeoAI & Spatial Intelligence | Real-time spatial trip intelligence converting natural-language travel briefs into live Mapbox GL road geometry across India, Gemini concierge, and NLP aspect-based review sentiment classification. | `React 19` `FastAPI` `Mapbox GL` `Gemini AI` `NLP` |
-| **#2** | [**Sentinel-AI**](https://github.com/Yash-Chavan-29/Sentinal-AI) | Computer Vision & Security | Autonomous live CCTV surveillance & altercation intelligence pairing Ultralytics YOLO11n ByteTrack multi-subject tracking with an X3D-M 3D CNN and kinetic energy analysis for sub-second physical threat detection. | `PyTorch` `YOLO11n` `3D CNN` `FastAPI` `ByteTrack` |
-| **#3** | [**SuryaJal™ (ಸೂರ್ಯಜಲ)**](https://github.com/Yash-Chavan-29/SuryaJal) | AgriTech & CleanTech | Solar-aware FAO-56 soil hydrology digital twin with 5 real-time optimization engines, Gemini 2.5 Vision Scout & trilingual Indic voice copilot (`gTTS`). `10/10` PyTests passing. | `Python` `Streamlit` `Gemini Vision` `Plotly 3D` |
-| **#4** | [**Persona Chat AI**](https://github.com/Yash-Chavan-29/persona-chat-ai) | GenAI / Vector RAG | FastAPI microservice parsing WhatsApp/Telegram logs into ChromaDB embeddings with PII redaction, Hinglish harmonization & realistic typing bursts (`33/33` PyTests passing). | `FastAPI` `ChromaDB` `Gemini 2.5` `Docker` |
-| **#5** | [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) &bull; [*(Walkthrough)*](https://github.com/Yash-Chavan-29/FITSync#video-overview--interactive-walkthrough) | HealthTech & Generative AI | Deterministic Mifflin-St Jeor nutrition engine paired with adaptive Gemini 2.5 Flash meal swaps, automated 5-page clinical PDF protocol generation, real-time metabolic window tracking, and Foundry Reelmark UI. | `React` `Express` `MongoDB` `Gemini 2.5` `jsPDF` |
-| **#6** | [**SupeRR Selector S2**](https://github.com/Yash-Chavan-29/superr-selector-s2-dashboard) | Sports Analytics & Decision AI | Rajasthan Royals IPL 2027 pressure scouting dashboard modeling phase-wise ball-by-ball performance, boundary friction, and match-up situational matrix for squad selection. | `Python` `Streamlit` `Pandas` `Plotly 3D` `Analytics` |
-| **#7** | [**Convoy Coordinator**](https://github.com/Yash-Chavan-29/Convoy-Coordinator) | Real-Time Systems | Multi-vehicle GPS telemetry sync via WebSockets (`socket.io`), Mapbox GL live tracking, route coordination & shared expense ledger with Capacitor Android support. | `React` `Socket.io` `Mapbox GL` `Capacitor` |
-| **#8** | [**Interactive Portfolio**](https://github.com/Yash-Chavan-29/interactive-portfolio) &bull; [*(Live WebGL)*](https://yash-chavan-29.github.io/interactive-portfolio/) | Creative WebGL & UI Craft | Editorial paper-and-ink interactive portfolio featuring kinetic Three.js blueprint craft, 2D orbit skill map, and Yash Shell interactive CLI. | `Three.js` `WebGL` `Tailwind CSS` `JavaScript` |
-| **#9** | [**EventHub**](https://github.com/Yash-Chavan-29/EventHub) | Full-Stack Web | Campus event ecosystem for discovery, registrations, RBAC organizer controls & admin auditing dashboard built on MERN. | `React` `Node.js` `Express` `MongoDB` |
-| **#10** | [**AI Presentation Generator**](https://github.com/Yash-Chavan-29/AI-Presentation-Generator) | GenAI Automation | Natural-language brief & source code to structured PowerPoint (`.pptx`) & PDF deck pipeline powered by Google Gemini AI & PptxGenJS / Puppeteer. | `Gemini AI` `Node.js` `PptxGenJS` `Puppeteer` |
-| **#11** | [**Vortex Stores & EcoStream**](https://github.com/Yash-Chavan-29/Vortex-Stores-EcoStream) | Full-Stack MERN & Mobile | Responsive gadget e-commerce platform (`Docker Compose`) and cross-platform Android audio streamer (`Capacitor`). | `MERN` `Docker` `Capacitor` `Tailwind` |
-| **#12** | [**AegisCosmos**](https://github.com/Yash-Chavan-29/AegisCosmos) | Aerospace Architecture | *(Architecture & Spec Package)* Orbital conjunction shield blueprint, interactive system visualizer & evaluator utilities. | `Architecture` `HTML5` `Python` `Specs` |
 
 ---
 
