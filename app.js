@@ -15,7 +15,37 @@
      ============================================================ */
   var PROJECTS = [
     {
-      id: 'suryajal', code: 'FIG. 01', name: 'SuryaJal', catLabel: 'AI / Python', cats: ['ai'],
+      id: 'geogen', code: 'FIG. 01', name: 'GeoGen AI', catLabel: 'GeoAI / Spatial', cats: ['ai', 'fullstack'],
+      color: '#059669', type: 'orbit',
+      desc: 'Real-time spatial trip intelligence turning natural-language prompts into live Mapbox road geometry across India.',
+      pitch: 'Spatial itinerary platform with live Mapbox GL route geometry, turn-by-turn navigation handoff, and review sentiment analytics.',
+      role: 'Full-stack & AI architecture — spatial routing, NLP aspect review pipeline, and vector PDF dossier export.',
+      stack: ['React 19', 'FastAPI', 'Mapbox GL', 'Google Gemini AI', 'NLP', 'Tailwind'],
+      metrics: [{ v: '100%', l: 'India road mesh' }, { v: 'Live', l: 'public app' }, { v: '3-tier', l: 'sentiment' }],
+      bullets: [
+        'Built a real-time spatial travel intelligence platform converting natural-language travel briefs into grounded itineraries with Mapbox GL JS route geometry across India.',
+        'Engineered an NLP review analysis pipeline extracting aspect-based sentiment (Positive, Neutral, Negative) across real places from Google Places API.',
+        'Implemented interactive stop reordering with dynamic transit leg recalculation and vector PDF trip dossier generation.'
+      ],
+      link: 'https://github.com/Yash-Chavan-29/geogen-ai'
+    },
+    {
+      id: 'sentinel', code: 'FIG. 02', name: 'Sentinel-AI', catLabel: 'Vision / PyTorch', cats: ['ai'],
+      color: '#dc2626', type: 'cubes',
+      desc: 'Autonomous live CCTV surveillance and altercation intelligence detecting physical assaults at the edge.',
+      pitch: 'Real-time video intelligence pairing YOLO11n ByteTrack with X3D-M 3D CNN for instantaneous physical threat detection.',
+      role: 'Solo build — video pipeline, optical kinetic analysis, multi-subject tracking, and emergency alert vault.',
+      stack: ['PyTorch', 'Ultralytics YOLO11n', 'X3D-M 3D CNN', 'ByteTrack', 'FastAPI', 'OpenCV'],
+      metrics: [{ v: '<15ms', l: 'tracking latency' }, { v: 'RTSP/USB', l: 'live streams' }, { v: 'Auto', l: 'incident vault' }],
+      bullets: [
+        'Developed an autonomous live surveillance system for CCTV, USB, and RTSP streams detecting physical fights and altercations in real time.',
+        'Integrated Ultralytics YOLO11n ByteTrack multi-subject tracking with an X3D-M 3D Convolutional Neural Network for optical kinetic motion analysis.',
+        'Built an instant incident vaulting pipeline that captures pre-buffered alert footage and triggers emergency sirens without bloated cloud upload queues.'
+      ],
+      link: 'https://github.com/Yash-Chavan-29/Sentinal-AI'
+    },
+    {
+      id: 'suryajal', code: 'FIG. 03', name: 'SuryaJal', catLabel: 'AI / Python', cats: ['ai'],
       color: '#c2410c', type: 'sun',
       desc: 'A solar-aware agronomic digital twin that syncs soil hydrology with the sun that pumps the water.',
       pitch: 'Solar-aware agronomic digital twin and multimodal AI copilot for irrigation decisions.',
@@ -30,7 +60,7 @@
       link: 'https://github.com/Yash-Chavan-29/SuryaJal'
     },
     {
-      id: 'persona', code: 'FIG. 02', name: 'Persona Chat AI', catLabel: 'AI / Python', cats: ['ai'],
+      id: 'persona', code: 'FIG. 04', name: 'Persona Chat AI', catLabel: 'AI / Python', cats: ['ai'],
       color: '#4f46e5', type: 'knot',
       desc: 'A FastAPI vector-RAG backend that learns how you text, then replies in your cadence.',
       pitch: 'WhatsApp-style few-shot vector RAG backend with PII redaction and realistic typing bursts.',
@@ -45,7 +75,7 @@
       link: 'https://github.com/Yash-Chavan-29/persona-chat-ai'
     },
     {
-      id: 'convoy', code: 'FIG. 03', name: 'Convoy Coordinator', catLabel: 'Real-Time', cats: ['realtime', 'fullstack'],
+      id: 'convoy', code: 'FIG. 05', name: 'Convoy Coordinator', catLabel: 'Real-Time', cats: ['realtime', 'fullstack'],
       color: '#047857', type: 'orbit',
       desc: 'Live fleet telemetry, shared trip expenses and a map that keeps the whole convoy together.',
       pitch: 'Real-time group transit platform built on room-scoped WebSocket events and Mapbox GL.',
@@ -60,22 +90,22 @@
       link: 'https://github.com/Yash-Chavan-29/Convoy-Coordinator'
     },
     {
-      id: 'fitsync', code: 'FIG. 04', name: 'FITSync', catLabel: 'Full Stack', cats: ['fullstack'],
+      id: 'fitsync', code: 'FIG. 06', name: 'FITSync', catLabel: 'Full Stack', cats: ['fullstack'],
       color: '#0369a1', type: 'core',
-      desc: 'A nutrition tracker that keeps the maths deterministic and the AI on a short leash.',
-      pitch: 'Deterministic metabolic engine and full-stack nutrition tracker with validated APIs.',
-      role: 'Full-stack — calculation engine, REST API, validation and test suite.',
-      stack: ['React 18', 'Vite', 'Node.js', 'Express', 'MongoDB', 'Zod', 'Jest'],
-      metrics: [{ v: '14/14', l: 'Jest tests' }, { v: 'BMR', l: 'Mifflin-St Jeor' }, { v: 'httpOnly', l: 'JWT cookies' }],
+      desc: 'Deterministic Mifflin-St Jeor nutrition math paired with adaptive Gemini meal swaps and PDF generator.',
+      pitch: 'Deterministic metabolic engine and full-stack generative nutrition planner with validated APIs.',
+      role: 'Full-stack — calculation engine, REST API, Gemini live assistant, and clinical PDF report pipeline.',
+      stack: ['React', 'Express', 'MongoDB', 'Gemini 2.5', 'jsPDF', 'Zod', 'Jest'],
+      metrics: [{ v: '14/14', l: 'Jest tests' }, { v: 'BMR/TDEE', l: 'Mifflin-St Jeor' }, { v: 'Real-Time', l: 'Gemini assistant' }],
       bullets: [
         'Engineered deterministic pure-function metabolic calculations — Mifflin-St Jeor BMR, TDEE, safety calorie floors and macro splits — decoupled from generative AI to prevent arithmetic errors.',
-        'Built Express REST endpoints protected by Zod schema validation, bcryptjs hashing and httpOnly JWT cookies.',
+        'Integrated live Gemini 2.5 Flash assistant with real-world time context, interactive meal swaps, and 5-page clinical protocol PDF generation.',
         'Shipped with 14/14 passing Jest unit tests covering boundary conditions in the metabolic engine.'
       ],
       link: 'https://github.com/Yash-Chavan-29/FITSync'
     },
     {
-      id: 'eventhub', code: 'FIG. 05', name: 'EventHub', catLabel: 'Full Stack', cats: ['fullstack'],
+      id: 'eventhub', code: 'FIG. 07', name: 'EventHub', catLabel: 'Full Stack', cats: ['fullstack'],
       color: '#0f766e', type: 'cubes',
       desc: 'A campus event ecosystem with role-based dashboards, QR passes and Excel rosters.',
       pitch: 'MERN campus event platform with organiser controls, QR ticketing and automated reporting.',
@@ -90,7 +120,7 @@
       link: 'https://github.com/Yash-Chavan-29/EventHub'
     },
     {
-      id: 'aegis', code: 'FIG. 06', name: 'AegisCosmos', catLabel: 'WebGL / Systems', cats: ['webgl', 'ai'],
+      id: 'aegis', code: 'FIG. 08', name: 'AegisCosmos', catLabel: 'WebGL / Systems', cats: ['webgl', 'ai'],
       color: '#6d28d9', type: 'orbit',
       desc: 'An orbital-conjunction shield: Keplerian maths, collision risk and a mission-control view.',
       pitch: 'Satellite orbit and collision-risk architecture with an interactive 3D mission-control concept.',

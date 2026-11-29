@@ -19,13 +19,13 @@
 
 ## 💫 About Me
 
-* 🔭 **Currently working on:** [**SuryaJal™**](https://github.com/Yash-Chavan-29/SuryaJal) (FAO-56 solar-aware agronomic digital twin), [**Persona Chat AI**](https://github.com/Yash-Chavan-29/persona-chat-ai) (FastAPI + ChromaDB RAG agent), and [**AegisCosmos**](https://github.com/Yash-Chavan-29/AegisCosmos) (orbital collision system architecture specification)
+* 🔭 **Currently working on:** [**GeoGen AI**](https://github.com/Yash-Chavan-29/geogen-ai) (spatial trip intelligence with Mapbox GL & Google Gemini), [**Sentinel-AI**](https://github.com/Yash-Chavan-29/Sentinal-AI) (autonomous live surveillance & altercation detection with YOLO11n + 3D CNN), [**SuryaJal™**](https://github.com/Yash-Chavan-29/SuryaJal) (FAO-56 solar agronomic digital twin), and [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) (deterministic metabolic math + adaptive AI meal swaps)
 * 🎓 **Education:** Bachelor of Computer Applications (B.C.A.) @ **KLE Technological University, Hubballi** *(Batch of 2027)*
-* 👯 **Looking to collaborate on:** Full-Stack GenAI apps, real-time WebSocket systems, and scalable cloud-native software
-* 🤝 **Looking for help with:** Scaling interactive 3D WebGL experiences, vector search optimization, and distributed backend architecture
-* 🌱 **Currently learning:** Three.js / WebGL 3D, production Vector RAG pipelines, Docker, and system design
-* 💬 **Ask me about:** Python, FastAPI, React.js, Node.js, ChromaDB, Socket.io, or system architecture
-* ⚡ **Fun fact:** I turn complex math and late-night coffee into sub-50ms real-time apps and interactive 3D web experiences 🚀
+* 👯 **Looking to collaborate on:** Full-Stack GenAI systems, computer vision pipelines, real-time WebSocket apps, and spatial intelligence
+* 🤝 **Looking for help with:** Scaling high-performance 3D WebGL interfaces, distributed vector retrieval, and edge video inference
+* 🌱 **Currently learning:** Advanced Computer Vision (3D CNNs & ByteTrack), Three.js / WebGL, production Vector RAG, and microservices architecture
+* 💬 **Ask me about:** Python, PyTorch, FastAPI, React.js, Node.js, ChromaDB, Mapbox GL, Socket.io, or system architecture
+* ⚡ **Fun fact:** I turn complex math and late-night coffee into sub-50ms real-time apps, spatial AI tools, and interactive 3D web experiences 🚀
 
 ---
 
@@ -33,15 +33,18 @@
 
 | Priority | Project | Domain | Architecture & Key Impact | Core Stack |
 | :---: | :--- | :--- | :--- | :--- |
-| **#1** | [**SuryaJal™ (ಸೂರ್ಯಜಲ)**](https://github.com/Yash-Chavan-29/SuryaJal) | AgriTech & CleanTech | Solar-aware FAO-56 soil hydrology digital twin with 5 real-time optimization engines, Gemini 2.5 Vision Scout & trilingual Indic voice copilot (`gTTS`). | `Python` `Streamlit` `Gemini Vision` `Plotly 3D` |
-| **#2** | [**Persona Chat AI**](https://github.com/Yash-Chavan-29/persona-chat-ai) | GenAI / Vector RAG | FastAPI microservice parsing WhatsApp/Telegram logs into ChromaDB embeddings with PII redaction, Hinglish harmonization & realistic typing bursts. | `FastAPI` `ChromaDB` `Gemini 2.5` `Docker` |
-| **#3** | [**Convoy Coordinator**](https://github.com/Yash-Chavan-29/Convoy-Coordinator) | Real-Time Systems | Multi-vehicle GPS telemetry sync via WebSockets (`socket.io`), Mapbox GL live tracking, route coordination & shared expense ledger with Capacitor Android support. | `React` `Socket.io` `Mapbox GL` `Capacitor` |
-| **#4** | [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) | HealthTech & AI | Deterministic BMR/TDEE Mifflin-St Jeor nutrition calculator paired with Zod-validated Gemini meal & workout generation (`14/14` Jest tests). | `React` `Express` `MongoDB` `Gemini` `Zod` |
-| **#5** | [**EventHub**](https://github.com/Yash-Chavan-29/EventHub) | Full-Stack Web | Campus event ecosystem for discovery, registrations, RBAC organizer controls & admin auditing dashboard built on MERN. | `React` `Node.js` `Express` `MongoDB` |
-| **#6** | [**AI Presentation Generator**](https://github.com/Yash-Chavan-29/AI-Presentation-Generator) | GenAI Automation | Natural-language brief & source code to structured PowerPoint (`.pptx`) & PDF deck pipeline powered by Google Gemini AI & PptxGenJS / Puppeteer. | `Gemini AI` `Node.js` `PptxGenJS` `Puppeteer` |
-| **#7** | [**Vortex Stores & EcoStream**](https://github.com/Yash-Chavan-29/Vortex-Stores-EcoStream) | Full-Stack MERN & Mobile | Responsive gadget e-commerce platform (`Docker Compose`) and cross-platform Android audio streamer (`Capacitor`). | `MERN` `Docker` `Capacitor` `Tailwind` |
-| **#8** | [**3D Space Portfolio**](https://github.com/Yash-Chavan-29/3D-Space-Portfolio) | WebGL & Creative UI | Interactive 3D starfield developer showcase featuring simulation modals and an embedded `Yash Shell` interactive CLI (`Three.js` + `Tailwind`). | `Three.js` `WebGL` `Tailwind` `HTML5` |
-| **#9** | [**AegisCosmos**](https://github.com/Yash-Chavan-29/AegisCosmos) | Aerospace Architecture | *(Architecture & Spec Package)* Orbital conjunction shield blueprint, interactive system visualizer & evaluator utilities. | `Architecture` `HTML5` `Python` `Specs` |
+| **#1** | [**GeoGen AI**](https://github.com/Yash-Chavan-29/geogen-ai) &bull; [*(Live App)*](https://yash-chavan-29.github.io/geogen-ai/) | GeoAI & Spatial Intelligence | Real-time spatial trip intelligence converting natural-language travel briefs into live Mapbox GL road geometry across India, Gemini concierge, and NLP aspect-based review sentiment classification. | `React 19` `FastAPI` `Mapbox GL` `Gemini AI` `NLP` |
+| **#2** | [**Sentinel-AI**](https://github.com/Yash-Chavan-29/Sentinal-AI) | Computer Vision & Security | Autonomous live CCTV surveillance & altercation intelligence pairing Ultralytics YOLO11n ByteTrack multi-subject tracking with an X3D-M 3D CNN and kinetic energy analysis for sub-second physical threat detection. | `PyTorch` `YOLO11n` `3D CNN` `FastAPI` `ByteTrack` |
+| **#3** | [**SuryaJal™ (ಸೂರ್ಯಜಲ)**](https://github.com/Yash-Chavan-29/SuryaJal) | AgriTech & CleanTech | Solar-aware FAO-56 soil hydrology digital twin with 5 real-time optimization engines, Gemini 2.5 Vision Scout & trilingual Indic voice copilot (`gTTS`). `10/10` PyTests passing. | `Python` `Streamlit` `Gemini Vision` `Plotly 3D` |
+| **#4** | [**Persona Chat AI**](https://github.com/Yash-Chavan-29/persona-chat-ai) | GenAI / Vector RAG | FastAPI microservice parsing WhatsApp/Telegram logs into ChromaDB embeddings with PII redaction, Hinglish harmonization & realistic typing bursts (`33/33` PyTests passing). | `FastAPI` `ChromaDB` `Gemini 2.5` `Docker` |
+| **#5** | [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) | HealthTech & Generative AI | Deterministic Mifflin-St Jeor nutrition engine paired with adaptive Gemini 2.5 Flash meal swaps, automated 5-page clinical PDF protocol generation, real-time metabolic window tracking, and Foundry Reelmark UI. | `React` `Express` `MongoDB` `Gemini 2.5` `jsPDF` |
+| **#6** | [**SupeRR Selector S2**](https://github.com/Yash-Chavan-29/superr-selector-s2-dashboard) | Sports Analytics & Decision AI | Rajasthan Royals IPL 2027 pressure scouting dashboard modeling phase-wise ball-by-ball performance, boundary friction, and match-up situational matrix for squad selection. | `Python` `Streamlit` `Pandas` `Plotly 3D` `Analytics` |
+| **#7** | [**Convoy Coordinator**](https://github.com/Yash-Chavan-29/Convoy-Coordinator) | Real-Time Systems | Multi-vehicle GPS telemetry sync via WebSockets (`socket.io`), Mapbox GL live tracking, route coordination & shared expense ledger with Capacitor Android support. | `React` `Socket.io` `Mapbox GL` `Capacitor` |
+| **#8** | [**Interactive Portfolio**](https://github.com/Yash-Chavan-29/interactive-portfolio) | Creative WebGL & UI Craft | Editorial paper-and-ink interactive portfolio featuring kinetic Three.js blueprint craft, 2D orbit skill map, and Yash Shell interactive CLI. | `Three.js` `WebGL` `Tailwind CSS` `JavaScript` |
+| **#9** | [**EventHub**](https://github.com/Yash-Chavan-29/EventHub) | Full-Stack Web | Campus event ecosystem for discovery, registrations, RBAC organizer controls & admin auditing dashboard built on MERN. | `React` `Node.js` `Express` `MongoDB` |
+| **#10** | [**AI Presentation Generator**](https://github.com/Yash-Chavan-29/AI-Presentation-Generator) | GenAI Automation | Natural-language brief & source code to structured PowerPoint (`.pptx`) & PDF deck pipeline powered by Google Gemini AI & PptxGenJS / Puppeteer. | `Gemini AI` `Node.js` `PptxGenJS` `Puppeteer` |
+| **#11** | [**Vortex Stores & EcoStream**](https://github.com/Yash-Chavan-29/Vortex-Stores-EcoStream) | Full-Stack MERN & Mobile | Responsive gadget e-commerce platform (`Docker Compose`) and cross-platform Android audio streamer (`Capacitor`). | `MERN` `Docker` `Capacitor` `Tailwind` |
+| **#12** | [**AegisCosmos**](https://github.com/Yash-Chavan-29/AegisCosmos) | Aerospace Architecture | *(Architecture & Spec Package)* Orbital conjunction shield blueprint, interactive system visualizer & evaluator utilities. | `Architecture` `HTML5` `Python` `Specs` |
 
 ---
 
@@ -55,22 +58,26 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-#### AI, RAG & Scientific Computing
+#### AI, Computer Vision & RAG
 ![Google Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![YOLOv11](https://img.shields.io/badge/YOLO11-00FFFF?style=for-the-badge&logo=ultralytics&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 
 #### Full-Stack Web & Real-Time Systems
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React](https://img.shields.io/badge/React%2019-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Mapbox](https://img.shields.io/badge/Mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white)
+![Mapbox](https://img.shields.io/badge/Mapbox%20GL-000000?style=for-the-badge&logo=mapbox&logoColor=white)
 
 #### Databases, Cloud & DevOps
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
