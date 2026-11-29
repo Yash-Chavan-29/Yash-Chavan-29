@@ -19,13 +19,56 @@
 
 ## 💫 About Me
 
-* 🔭 **Currently working on:** [**GeoGen AI**](https://github.com/Yash-Chavan-29/geogen-ai) (spatial trip intelligence with Mapbox GL & Google Gemini), [**Sentinel-AI**](https://github.com/Yash-Chavan-29/Sentinal-AI) (autonomous live surveillance & altercation detection with YOLO11n + 3D CNN), [**SuryaJal™**](https://github.com/Yash-Chavan-29/SuryaJal) (FAO-56 solar agronomic digital twin), and [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) (deterministic metabolic math + adaptive AI meal swaps)
+* 🔭 **Currently engineering:** [**GeoGen AI**](https://github.com/Yash-Chavan-29/geogen-ai) (spatial trip intelligence with Mapbox GL & Google Gemini), [**Sentinel-AI**](https://github.com/Yash-Chavan-29/Sentinal-AI) (autonomous live surveillance & altercation intelligence with YOLO11n + 3D CNN), [**SuryaJal™**](https://github.com/Yash-Chavan-29/SuryaJal) (FAO-56 solar agronomic digital twin), and [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) (deterministic metabolic math + adaptive AI meal swaps).
 * 🎓 **Education:** Bachelor of Computer Applications (B.C.A.) @ **KLE Technological University, Hubballi** *(Batch of 2027)*
-* 👯 **Looking to collaborate on:** Full-Stack GenAI systems, computer vision pipelines, real-time WebSocket apps, and spatial intelligence
-* 🤝 **Looking for help with:** Scaling high-performance 3D WebGL interfaces, distributed vector retrieval, and edge video inference
-* 🌱 **Currently learning:** Advanced Computer Vision (3D CNNs & ByteTrack), Three.js / WebGL, production Vector RAG, and microservices architecture
-* 💬 **Ask me about:** Python, PyTorch, FastAPI, React.js, Node.js, ChromaDB, Mapbox GL, Socket.io, or system architecture
+* 👯 **Looking to collaborate on:** Full-Stack GenAI systems, computer vision edge pipelines, real-time spatial applications, and high-performance WebGL interfaces.
+* 🤝 **Looking for help with:** Scaling low-latency 3D WebGL scenes, distributed vector retrieval architectures, and hardware-accelerated video inference.
+* 🌱 **Currently learning:** Advanced Computer Vision (3D CNNs & ByteTrack), Three.js / WebGL, production Vector RAG, and microservices architecture.
+* 💬 **Ask me about:** Python, PyTorch, FastAPI, React.js, Node.js, ChromaDB, Mapbox GL, Socket.io, or system architecture.
 * ⚡ **Fun fact:** I turn complex math and late-night coffee into sub-50ms real-time apps, spatial AI tools, and interactive 3D web experiences 🚀
+
+---
+
+## 📸 Flagship Systems Tour
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <b>GeoGen AI — Spatial Trip & Navigation Intelligence</b><br/>
+      <a href="https://github.com/Yash-Chavan-29/geogen-ai">
+        <img src="https://raw.githubusercontent.com/Yash-Chavan-29/geogen-ai/main/docs/screenshots/02_map_and_planner.jpg" alt="GeoGen AI Mapbox Route Geometry" width="100%" style="border-radius: 8px;"/>
+      </a>
+      <p align="left"><sub>Interactive Mapbox GL JS spatial road geometry across India, Google Places API aspect-based sentiment analysis, and 1-click Google Maps navigation handoff.</sub></p>
+      <a href="https://yash-chavan-29.github.io/geogen-ai/"><b>🚀 Live App</b></a> • <a href="https://github.com/Yash-Chavan-29/geogen-ai"><b>💻 Repository</b></a>
+    </td>
+    <td width="50%" align="center">
+      <b>FITSync — Generative Workout & Nutrition Planner</b><br/>
+      <a href="https://github.com/Yash-Chavan-29/FITSync">
+        <img src="https://raw.githubusercontent.com/Yash-Chavan-29/FITSync/main/docs/overview_walkthrough.gif" alt="FITSync Platform Walkthrough" width="100%" style="border-radius: 8px;"/>
+      </a>
+      <p align="left"><sub>Deterministic Mifflin-St Jeor metabolic calculations paired with adaptive Gemini 2.5 Flash meal swaps, live eating window tracking, and automated 5-page clinical PDF generation.</sub></p>
+      <a href="https://github.com/Yash-Chavan-29/FITSync#video-overview--interactive-walkthrough"><b>🎬 Video Walkthrough</b></a> • <a href="https://github.com/Yash-Chavan-29/FITSync"><b>💻 Repository</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>Sentinel-AI — Autonomous CCTV Altercation Detection</b><br/>
+      <a href="https://github.com/Yash-Chavan-29/Sentinal-AI">
+        <img src="https://raw.githubusercontent.com/Yash-Chavan-29/Sentinal-AI/main/assets/altercation_alert_preview.jpg" alt="Sentinel-AI Threat Detection Alert" width="100%" style="border-radius: 8px;"/>
+      </a>
+      <p align="left"><sub>Sub-millisecond live video tracking pairing Ultralytics YOLO11n ByteTrack with an X3D-M 3D CNN and kinetic energy analysis for immediate physical altercation alerts.</sub></p>
+      <a href="https://github.com/Yash-Chavan-29/Sentinal-AI"><b>💻 Repository</b></a> • <a href="https://github.com/Yash-Chavan-29/Sentinal-AI#live-tracking--altercation-previews"><b>📊 Architecture</b></a>
+    </td>
+    <td width="50%" align="center">
+      <b>SuryaJal™ (ಸೂರ್ಯಜಲ) — Solar Soil Hydrology Twin</b><br/>
+      <a href="https://github.com/Yash-Chavan-29/SuryaJal">
+        <img src="./banner.png" alt="SuryaJal Agronomic Digital Twin" width="100%" style="border-radius: 8px;"/>
+      </a>
+      <p align="left"><sub>FAO-56 solar-aware agronomic digital twin with 5 real-time optimization engines, Gemini 2.5 Vision Scout, and trilingual Indic voice copilot (Kannada, Hindi, English).</sub></p>
+      <a href="https://github.com/Yash-Chavan-29/SuryaJal"><b>💻 Repository</b></a> • <b>10/10 PyTests Passing</b>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -37,10 +80,10 @@
 | **#2** | [**Sentinel-AI**](https://github.com/Yash-Chavan-29/Sentinal-AI) | Computer Vision & Security | Autonomous live CCTV surveillance & altercation intelligence pairing Ultralytics YOLO11n ByteTrack multi-subject tracking with an X3D-M 3D CNN and kinetic energy analysis for sub-second physical threat detection. | `PyTorch` `YOLO11n` `3D CNN` `FastAPI` `ByteTrack` |
 | **#3** | [**SuryaJal™ (ಸೂರ್ಯಜಲ)**](https://github.com/Yash-Chavan-29/SuryaJal) | AgriTech & CleanTech | Solar-aware FAO-56 soil hydrology digital twin with 5 real-time optimization engines, Gemini 2.5 Vision Scout & trilingual Indic voice copilot (`gTTS`). `10/10` PyTests passing. | `Python` `Streamlit` `Gemini Vision` `Plotly 3D` |
 | **#4** | [**Persona Chat AI**](https://github.com/Yash-Chavan-29/persona-chat-ai) | GenAI / Vector RAG | FastAPI microservice parsing WhatsApp/Telegram logs into ChromaDB embeddings with PII redaction, Hinglish harmonization & realistic typing bursts (`33/33` PyTests passing). | `FastAPI` `ChromaDB` `Gemini 2.5` `Docker` |
-| **#5** | [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) | HealthTech & Generative AI | Deterministic Mifflin-St Jeor nutrition engine paired with adaptive Gemini 2.5 Flash meal swaps, automated 5-page clinical PDF protocol generation, real-time metabolic window tracking, and Foundry Reelmark UI. | `React` `Express` `MongoDB` `Gemini 2.5` `jsPDF` |
+| **#5** | [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) &bull; [*(Walkthrough)*](https://github.com/Yash-Chavan-29/FITSync#video-overview--interactive-walkthrough) | HealthTech & Generative AI | Deterministic Mifflin-St Jeor nutrition engine paired with adaptive Gemini 2.5 Flash meal swaps, automated 5-page clinical PDF protocol generation, real-time metabolic window tracking, and Foundry Reelmark UI. | `React` `Express` `MongoDB` `Gemini 2.5` `jsPDF` |
 | **#6** | [**SupeRR Selector S2**](https://github.com/Yash-Chavan-29/superr-selector-s2-dashboard) | Sports Analytics & Decision AI | Rajasthan Royals IPL 2027 pressure scouting dashboard modeling phase-wise ball-by-ball performance, boundary friction, and match-up situational matrix for squad selection. | `Python` `Streamlit` `Pandas` `Plotly 3D` `Analytics` |
 | **#7** | [**Convoy Coordinator**](https://github.com/Yash-Chavan-29/Convoy-Coordinator) | Real-Time Systems | Multi-vehicle GPS telemetry sync via WebSockets (`socket.io`), Mapbox GL live tracking, route coordination & shared expense ledger with Capacitor Android support. | `React` `Socket.io` `Mapbox GL` `Capacitor` |
-| **#8** | [**Interactive Portfolio**](https://github.com/Yash-Chavan-29/interactive-portfolio) | Creative WebGL & UI Craft | Editorial paper-and-ink interactive portfolio featuring kinetic Three.js blueprint craft, 2D orbit skill map, and Yash Shell interactive CLI. | `Three.js` `WebGL` `Tailwind CSS` `JavaScript` |
+| **#8** | [**Interactive Portfolio**](https://github.com/Yash-Chavan-29/interactive-portfolio) &bull; [*(Live WebGL)*](https://yash-chavan-29.github.io/interactive-portfolio/) | Creative WebGL & UI Craft | Editorial paper-and-ink interactive portfolio featuring kinetic Three.js blueprint craft, 2D orbit skill map, and Yash Shell interactive CLI. | `Three.js` `WebGL` `Tailwind CSS` `JavaScript` |
 | **#9** | [**EventHub**](https://github.com/Yash-Chavan-29/EventHub) | Full-Stack Web | Campus event ecosystem for discovery, registrations, RBAC organizer controls & admin auditing dashboard built on MERN. | `React` `Node.js` `Express` `MongoDB` |
 | **#10** | [**AI Presentation Generator**](https://github.com/Yash-Chavan-29/AI-Presentation-Generator) | GenAI Automation | Natural-language brief & source code to structured PowerPoint (`.pptx`) & PDF deck pipeline powered by Google Gemini AI & PptxGenJS / Puppeteer. | `Gemini AI` `Node.js` `PptxGenJS` `Puppeteer` |
 | **#11** | [**Vortex Stores & EcoStream**](https://github.com/Yash-Chavan-29/Vortex-Stores-EcoStream) | Full-Stack MERN & Mobile | Responsive gadget e-commerce platform (`Docker Compose`) and cross-platform Android audio streamer (`Capacitor`). | `MERN` `Docker` `Capacitor` `Tailwind` |
