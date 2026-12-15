@@ -46,7 +46,7 @@
 | **#11** | [**AI Presentation Generator**](https://github.com/Yash-Chavan-29/AI-Presentation-Generator) | GenAI Automation | Natural-language brief & source code to structured PowerPoint (`.pptx`) & PDF deck pipeline powered by Google Gemini AI & PptxGenJS / Puppeteer. | `Gemini AI` `Node.js` `PptxGenJS` `Puppeteer` |
 | **#12** | [**Vortex Stores & EcoStream**](https://github.com/Yash-Chavan-29/Vortex-Stores-EcoStream) | Full-Stack MERN & Mobile | Responsive gadget e-commerce platform (`Docker Compose`) and cross-platform Android audio streamer (`Capacitor`). | `MERN` `Docker` `Capacitor` `Tailwind` |
 | **#13** | [**AegisCosmos**](https://github.com/Yash-Chavan-29/AegisCosmos) | Aerospace Architecture | *(Architecture & Spec Package)* Orbital conjunction shield blueprint, interactive system visualizer & evaluator utilities. | `Architecture` `HTML5` `Python` `Specs` |
-| **#14** | [**TalentMesh — Candidate Semantic Matching**](https://github.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching) | Semantic Search & Ranking | Concept-over-keyword candidate search (`128-d` embeddings, in-memory cosine similarity, hand-built `TopKMinHeap` tie-breaking, `100` vs `10,000` index benchmarks, `13/13` PyTests passing). | `FastAPI` `NumPy` `SQLite` `PyTest` `Geist UI` |
+| **#14** | [**TalentMesh — Candidate Semantic Matching**](https://github.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching) &bull; [*(Live App)*](https://talentmesh-candidate-semantic-match.vercel.app) | Semantic Search & Ranking | Concept-over-keyword candidate search (`128-d` embeddings, in-memory cosine similarity, hand-built `TopKMinHeap` tie-breaking, `100` vs `10,000` index benchmarks, `13/13` PyTests passing). | `FastAPI` `NumPy` `SQLite` `PyTest` `Geist UI` |
 
 ---
 
@@ -104,7 +104,7 @@
         <img src="https://raw.githubusercontent.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching/main/docs/screenshots/01_overview_and_search.png" alt="TalentMesh Candidate Semantic Matching" width="100%" style="border-radius: 8px;"/>
       </a>
       <p align="left"><sub>Concept-over-keyword candidate ranking with 128-d semantic embeddings, hand-built TopKMinHeap tie-breaking, SQL LIKE baseline comparison, and 100/10,000-row benchmarks.</sub></p>
-      <a href="https://github.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching"><b>💻 Repository</b></a> • <b>13/13 PyTests Passing</b>
+      <a href="https://talentmesh-candidate-semantic-match.vercel.app"><b>🚀 Live App</b></a> • <a href="https://github.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching"><b>💻 Repository</b></a> • <b>13/13 PyTests Passing</b>
     </td>
   </tr>
 </table>
