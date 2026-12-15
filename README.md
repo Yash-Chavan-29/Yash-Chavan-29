@@ -19,7 +19,7 @@
 
 ## 💫 About Me
 
-* 🔭 **Currently engineering:** [**GeoGen AI**](https://github.com/Yash-Chavan-29/geogen-ai) (spatial trip intelligence with Mapbox GL & Google Gemini), [**Sentinel-AI**](https://github.com/Yash-Chavan-29/Sentinal-AI) (autonomous live surveillance & altercation intelligence with YOLO11n + 3D CNN), [**PaperTally AI**](https://github.com/Yash-Chavan-29/paper-tally-ai) (RAM-only phone capture & Gemini Flash exam booklet tallying), [**SuryaJal™**](https://github.com/Yash-Chavan-29/SuryaJal) (FAO-56 solar agronomic digital twin), and [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) (deterministic metabolic math + adaptive AI meal swaps).
+* 🔭 **Currently engineering:** [**TalentMesh (Candidate Semantic Matching)**](https://github.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching) (128-d semantic embeddings, in-memory cosine similarity & hand-built `TopKMinHeap` ranking), [**GeoGen AI**](https://github.com/Yash-Chavan-29/geogen-ai) (spatial trip intelligence with Mapbox GL & Google Gemini), [**Sentinel-AI**](https://github.com/Yash-Chavan-29/Sentinal-AI) (autonomous live surveillance & altercation intelligence with YOLO11n + 3D CNN), [**PaperTally AI**](https://github.com/Yash-Chavan-29/paper-tally-ai) (RAM-only phone capture & Gemini Flash exam booklet tallying), [**SuryaJal™**](https://github.com/Yash-Chavan-29/SuryaJal) (FAO-56 solar agronomic digital twin), and [**FITSync**](https://github.com/Yash-Chavan-29/FITSync) (deterministic metabolic math + adaptive AI meal swaps).
 * 🎓 **Education:** Bachelor of Computer Applications (B.C.A.) @ **KLE Technological University, Hubballi** *(Batch of 2027)*
 * 👯 **Looking to collaborate on:** Full-Stack GenAI systems, computer vision edge pipelines, real-time spatial applications, and high-performance WebGL interfaces.
 * 🤝 **Looking for help with:** Scaling low-latency 3D WebGL scenes, distributed vector retrieval architectures, and hardware-accelerated video inference.
@@ -46,6 +46,7 @@
 | **#11** | [**AI Presentation Generator**](https://github.com/Yash-Chavan-29/AI-Presentation-Generator) | GenAI Automation | Natural-language brief & source code to structured PowerPoint (`.pptx`) & PDF deck pipeline powered by Google Gemini AI & PptxGenJS / Puppeteer. | `Gemini AI` `Node.js` `PptxGenJS` `Puppeteer` |
 | **#12** | [**Vortex Stores & EcoStream**](https://github.com/Yash-Chavan-29/Vortex-Stores-EcoStream) | Full-Stack MERN & Mobile | Responsive gadget e-commerce platform (`Docker Compose`) and cross-platform Android audio streamer (`Capacitor`). | `MERN` `Docker` `Capacitor` `Tailwind` |
 | **#13** | [**AegisCosmos**](https://github.com/Yash-Chavan-29/AegisCosmos) | Aerospace Architecture | *(Architecture & Spec Package)* Orbital conjunction shield blueprint, interactive system visualizer & evaluator utilities. | `Architecture` `HTML5` `Python` `Specs` |
+| **#14** | [**TalentMesh — Candidate Semantic Matching**](https://github.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching) | Semantic Search & Ranking | Concept-over-keyword candidate search (`128-d` embeddings, in-memory cosine similarity, hand-built `TopKMinHeap` tie-breaking, `100` vs `10,000` index benchmarks, `13/13` PyTests passing). | `FastAPI` `NumPy` `SQLite` `PyTest` `Geist UI` |
 
 ---
 
@@ -96,6 +97,14 @@
       </a>
       <p align="left"><sub>FAO-56 solar-aware agronomic digital twin with 5 real-time optimization engines, Gemini 2.5 Vision Scout, and trilingual Indic voice copilot (Kannada, Hindi, English).</sub></p>
       <a href="https://github.com/Yash-Chavan-29/SuryaJal"><b>💻 Repository</b></a> • <b>10/10 PyTests Passing</b>
+    </td>
+    <td width="50%" align="center">
+      <b>TalentMesh — Candidate Semantic Matching System</b><br/>
+      <a href="https://github.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching">
+        <img src="https://raw.githubusercontent.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching/main/docs/screenshots/01_overview_and_search.png" alt="TalentMesh Candidate Semantic Matching" width="100%" style="border-radius: 8px;"/>
+      </a>
+      <p align="left"><sub>Concept-over-keyword candidate ranking with 128-d semantic embeddings, hand-built TopKMinHeap tie-breaking, SQL LIKE baseline comparison, and 100/10,000-row benchmarks.</sub></p>
+      <a href="https://github.com/Yash-Chavan-29/TalentMesh-Candidate-Semantic-Matching"><b>💻 Repository</b></a> • <b>13/13 PyTests Passing</b>
     </td>
   </tr>
 </table>
